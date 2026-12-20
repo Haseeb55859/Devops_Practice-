@@ -1,0 +1,9 @@
+services:
+  web:
+    build: ./app/
+    ports:
+      - "5000:3000"
+  web2:
+    build: ./app2/
+    ports:
+      - "5001:3000"
