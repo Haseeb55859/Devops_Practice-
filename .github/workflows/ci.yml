@@ -1,0 +1,17 @@
+name: CI_Pipeline
+
+on:
+  push:
+    branches: ["main"]
+
+jobs:
+  job_1:
+    runs-on: ubuntu-latest
+    steps:
+    - name: packages isntallation
+      run: npm install
+
+    - name: start project
+      run: npm start
+
+    
