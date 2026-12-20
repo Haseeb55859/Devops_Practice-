@@ -6,6 +6,10 @@
   "bugs": {
     "url": "https://github.com/Haseeb55859/Devops_Practice-/issues"
   },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Haseeb55859/Devops_Practice-.git"
@@ -13,8 +17,6 @@
   "license": "ISC",
   "author": "",
   "type": "commonjs",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  }
+  "main": "index.js"
+
 }
