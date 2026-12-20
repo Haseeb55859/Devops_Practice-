@@ -2,21 +2,17 @@
   "name": "node_project",
   "version": "1.0.0",
   "description": "",
-  "homepage": "https://github.com/Haseeb55859/Devops_Practice-#readme",
-  "bugs": {
-    "url": "https://github.com/Haseeb55859/Devops_Practice-/issues"
-  },
+  "main": "index.js",
+  "type": "commonjs",
   "scripts": {
     "start": "node index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "check": "node --check index.js"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Haseeb55859/Devops_Practice-.git"
+    "url": "git+https://github.com"
   },
-  "license": "ISC",
+  "keywords": [],
   "author": "",
-  "type": "commonjs",
-  "main": "index.js"
-
+  "license": "ISC"
 }
